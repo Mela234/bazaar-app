@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Bazaar",
+    "slug": "bazaar-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FAF6F0"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bazaar.app"
+    },
+    "android": {
+      "package": "com.bazaar.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#D35400"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
