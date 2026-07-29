@@ -1,0 +1,36 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="basket">
+      <path d="M 272 376 H 752 L 728 752 A 46 46 0 0 1 682 796 H 342 A 46 46 0 0 1 296 752 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- handle -->
+  <path d="M 400 400 V 348 A 112 112 0 0 1 624 348 V 400"
+        fill="none" stroke="#2E5A27" stroke-width="36" stroke-linecap="round"/>
+
+  <!-- basket body -->
+  <path d="M 272 376 H 752 L 728 752 A 46 46 0 0 1 682 796 H 342 A 46 46 0 0 1 296 752 Z" fill="#D35400"/>
+
+  <g clip-path="url(#basket)">
+    <!-- awning band under the rim -->
+    <rect x="272" y="376" width="96" height="94" fill="#FBE3D0"/>
+    <rect x="368" y="376" width="96" height="94" fill="#F4D03F"/>
+    <rect x="464" y="376" width="96" height="94" fill="#FBE3D0"/>
+    <rect x="560" y="376" width="96" height="94" fill="#F4D03F"/>
+    <rect x="656" y="376" width="96" height="94" fill="#FBE3D0"/>
+    <circle cx="320" cy="470" r="48" fill="#FBE3D0"/>
+    <circle cx="416" cy="470" r="48" fill="#F4D03F"/>
+    <circle cx="512" cy="470" r="48" fill="#FBE3D0"/>
+    <circle cx="608" cy="470" r="48" fill="#F4D03F"/>
+    <circle cx="704" cy="470" r="48" fill="#FBE3D0"/>
+
+    <!-- weave slats -->
+    <line x1="250" y1="608" x2="774" y2="608" stroke="#A84400" stroke-width="14"/>
+    <line x1="250" y1="678" x2="774" y2="678" stroke="#A84400" stroke-width="14"/>
+    <line x1="250" y1="748" x2="774" y2="748" stroke="#A84400" stroke-width="14"/>
+  </g>
+
+  <!-- rim -->
+  <rect x="252" y="352" width="520" height="44" rx="22" fill="#2E5A27"/>
+</svg>
